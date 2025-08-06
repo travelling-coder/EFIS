@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: auto;
+  position: relative;
+  user-select: none;
+}
+
+.efis-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1050px;
+  height: 800px;
+  border: 2px solid #42dbad;
+  background-color: #111;
+  padding: 50px;
+  gap: 20px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+#handlerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  height: 800px;
+  box-sizing: border-box;
+  justify-content: space-between;
+  border: 2px solid #fff;
+  padding: 100px;
+}
+
+/* .translation {
+    transition: transform 0.5s;
+} */

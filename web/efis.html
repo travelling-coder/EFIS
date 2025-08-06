@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EFIS 仪表盘</title>
+    <link rel="stylesheet" href="./styles/index.css">
+    <link rel="stylesheet" href="./styles/bController.css">
+    <link rel="stylesheet" href="./styles/vController.css">
+    <link rel="stylesheet" href="./styles/controller.css">
+    <script src="./libs/jquery.js"></script>
+    <script src="./libs/constants.js"></script>
+    <script src="./scripts/common.js"></script>
+    <script src="./scripts/parser.js"></script>
+    <script src="./scripts/efis/BController.js"></script>
+    <script src="./scripts/efis/VController.js"></script>
+    <script src="./scripts/efis/Controller.js"></script>
+    <script src="./scripts/efis/index.js" type="module"></script>
+    <script src="./scripts/events.js"></script>
+    <script async src="./scripts/ws.js"></script>
+</head>
+
+<body>
+    <div id="handlerContainer"></div>
+    <div class="efis-container">
+        <div id="speedIndicator" title="速度仪"></div>
+        <div id="attitudeIndicator" title="水平仪"></div>
+        <div id="heightIndicator" title="高度仪"></div>
+    </div>
+    <!-- <div class="attitudeHandler" title="水平控制"></div>
+    <div class="heightHandler" title="高度控制"></div> -->
+</body>
+
+</html>
